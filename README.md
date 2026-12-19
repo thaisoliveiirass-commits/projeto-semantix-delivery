@@ -5,7 +5,7 @@ Autora: **Thais Oliveira Silva**
 
 > **Pergunta de negócio:** como um restaurante de delivery pode usar o histórico de pedidos para **planejar a capacidade** (cozinha e entregadores por horário) e as **compras de insumos**, evitando filas e atrasos nos picos e ociosidade e desperdício nos vales?
 
-📊 **Dashboard (Looker Studio):** _link na seção [Visualização](#5-visualização-looker-studio)_
+📊 **Dashboard (Looker Studio):** https://datastudio.google.com/reporting/b8491e67-73df-4f8d-8d5f-a181400f4d50
 📓 **Notebook da análise:** [`notebooks/01_eda_sop_delivery.ipynb`](notebooks/01_eda_sop_delivery.ipynb)
 📄 **Documentação em PDF:** [`docs/documentacao_projeto_semantix.pdf`](docs/documentacao_projeto_semantix.pdf)
 
@@ -72,10 +72,13 @@ order_details ──(order_id)──> orders          data e hora do pedido
 
 ## 5. Visualização (Looker Studio)
 
-O dashboard resume os KPIs, o mapa de calor hora × dia, a curva ABC, os insumos e a previsão em relação ao realizado.
-**Link:** _será adicionado aqui assim que o painel for publicado_
+O dashboard (Looker Studio, hoje chamado Data Studio) resume os KPIs de pizzas e receita, a demanda por dia da semana e por hora (os dois picos de operação), o mix por categoria, a série diária e a curva de receita por sabor (Pareto/ABC).
 
-As bases usadas no painel estão em [`data/processed/`](data/processed) e são geradas pelo notebook.
+**Link:** https://datastudio.google.com/reporting/b8491e67-73df-4f8d-8d5f-a181400f4d50
+
+![Dashboard S&OP Delivery](docs/img/dashboard_datastudio.jpg)
+
+A base do painel é [`data/processed/looker_vendas.csv`](data/processed/looker_vendas.csv), agregada por data, hora, dia da semana, sabor, categoria e tamanho. A receita está em centavos (`receita_centavos`) para não depender do separador decimal do idioma da planilha; no painel, o campo calculado `Receita (US$)` = `SUM(receita_centavos)/100`. As demais bases estão em [`data/processed/`](data/processed) e são geradas pelo notebook.
 
 ## 6. Conclusões e recomendações
 
