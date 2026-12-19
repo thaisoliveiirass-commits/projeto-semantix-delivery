@@ -1,0 +1,511 @@
+semana,ingrediente,pizzas
+2015-01-05,Mozzarella Cheese,972
+2015-01-12,Mozzarella Cheese,917
+2015-01-19,Mozzarella Cheese,968
+2015-01-26,Mozzarella Cheese,975
+2015-02-02,Mozzarella Cheese,988
+2015-02-09,Mozzarella Cheese,976
+2015-02-16,Mozzarella Cheese,933
+2015-02-23,Mozzarella Cheese,972
+2015-03-02,Mozzarella Cheese,996
+2015-03-09,Mozzarella Cheese,965
+2015-03-16,Mozzarella Cheese,949
+2015-03-23,Mozzarella Cheese,954
+2015-03-30,Mozzarella Cheese,1025
+2015-04-06,Mozzarella Cheese,968
+2015-04-13,Mozzarella Cheese,967
+2015-04-20,Mozzarella Cheese,975
+2015-04-27,Mozzarella Cheese,934
+2015-05-04,Mozzarella Cheese,985
+2015-05-11,Mozzarella Cheese,1046
+2015-05-18,Mozzarella Cheese,953
+2015-05-25,Mozzarella Cheese,924
+2015-06-01,Mozzarella Cheese,997
+2015-06-08,Mozzarella Cheese,962
+2015-06-15,Mozzarella Cheese,920
+2015-06-22,Mozzarella Cheese,980
+2015-06-29,Mozzarella Cheese,1066
+2015-07-06,Mozzarella Cheese,950
+2015-07-13,Mozzarella Cheese,981
+2015-07-20,Mozzarella Cheese,985
+2015-07-27,Mozzarella Cheese,926
+2015-08-03,Mozzarella Cheese,955
+2015-08-10,Mozzarella Cheese,994
+2015-08-17,Mozzarella Cheese,959
+2015-08-24,Mozzarella Cheese,866
+2015-08-31,Mozzarella Cheese,945
+2015-09-07,Mozzarella Cheese,1009
+2015-09-14,Mozzarella Cheese,974
+2015-09-21,Mozzarella Cheese,674
+2015-09-28,Mozzarella Cheese,1008
+2015-10-05,Mozzarella Cheese,794
+2015-10-12,Mozzarella Cheese,933
+2015-10-19,Mozzarella Cheese,876
+2015-10-26,Mozzarella Cheese,810
+2015-11-02,Mozzarella Cheese,970
+2015-11-09,Mozzarella Cheese,944
+2015-11-16,Mozzarella Cheese,908
+2015-11-23,Mozzarella Cheese,1186
+2015-11-30,Mozzarella Cheese,1013
+2015-12-07,Mozzarella Cheese,959
+2015-12-14,Mozzarella Cheese,962
+2015-12-21,Mozzarella Cheese,693
+2015-01-05,Garlic,564
+2015-01-12,Garlic,519
+2015-01-19,Garlic,565
+2015-01-26,Garlic,578
+2015-02-02,Garlic,575
+2015-02-09,Garlic,561
+2015-02-16,Garlic,508
+2015-02-23,Garlic,559
+2015-03-02,Garlic,519
+2015-03-09,Garlic,539
+2015-03-16,Garlic,543
+2015-03-23,Garlic,537
+2015-03-30,Garlic,563
+2015-04-06,Garlic,544
+2015-04-13,Garlic,564
+2015-04-20,Garlic,558
+2015-04-27,Garlic,525
+2015-05-04,Garlic,556
+2015-05-11,Garlic,574
+2015-05-18,Garlic,537
+2015-05-25,Garlic,506
+2015-06-01,Garlic,608
+2015-06-08,Garlic,537
+2015-06-15,Garlic,556
+2015-06-22,Garlic,569
+2015-06-29,Garlic,574
+2015-07-06,Garlic,525
+2015-07-13,Garlic,580
+2015-07-20,Garlic,537
+2015-07-27,Garlic,509
+2015-08-03,Garlic,528
+2015-08-10,Garlic,563
+2015-08-17,Garlic,539
+2015-08-24,Garlic,493
+2015-08-31,Garlic,505
+2015-09-07,Garlic,565
+2015-09-14,Garlic,532
+2015-09-21,Garlic,358
+2015-09-28,Garlic,534
+2015-10-05,Garlic,450
+2015-10-12,Garlic,524
+2015-10-19,Garlic,501
+2015-10-26,Garlic,434
+2015-11-02,Garlic,553
+2015-11-09,Garlic,511
+2015-11-16,Garlic,514
+2015-11-23,Garlic,688
+2015-11-30,Garlic,575
+2015-12-07,Garlic,553
+2015-12-14,Garlic,556
+2015-12-21,Garlic,359
+2015-01-05,Tomatoes,511
+2015-01-12,Tomatoes,524
+2015-01-19,Tomatoes,516
+2015-01-26,Tomatoes,542
+2015-02-02,Tomatoes,531
+2015-02-09,Tomatoes,551
+2015-02-16,Tomatoes,502
+2015-02-23,Tomatoes,518
+2015-03-02,Tomatoes,531
+2015-03-09,Tomatoes,522
+2015-03-16,Tomatoes,520
+2015-03-23,Tomatoes,516
+2015-03-30,Tomatoes,575
+2015-04-06,Tomatoes,551
+2015-04-13,Tomatoes,551
+2015-04-20,Tomatoes,552
+2015-04-27,Tomatoes,505
+2015-05-04,Tomatoes,518
+2015-05-11,Tomatoes,539
+2015-05-18,Tomatoes,520
+2015-05-25,Tomatoes,498
+2015-06-01,Tomatoes,556
+2015-06-08,Tomatoes,521
+2015-06-15,Tomatoes,518
+2015-06-22,Tomatoes,563
+2015-06-29,Tomatoes,565
+2015-07-06,Tomatoes,530
+2015-07-13,Tomatoes,536
+2015-07-20,Tomatoes,542
+2015-07-27,Tomatoes,501
+2015-08-03,Tomatoes,509
+2015-08-10,Tomatoes,515
+2015-08-17,Tomatoes,504
+2015-08-24,Tomatoes,489
+2015-08-31,Tomatoes,505
+2015-09-07,Tomatoes,547
+2015-09-14,Tomatoes,509
+2015-09-21,Tomatoes,376
+2015-09-28,Tomatoes,540
+2015-10-05,Tomatoes,430
+2015-10-12,Tomatoes,518
+2015-10-19,Tomatoes,474
+2015-10-26,Tomatoes,436
+2015-11-02,Tomatoes,515
+2015-11-09,Tomatoes,498
+2015-11-16,Tomatoes,525
+2015-11-23,Tomatoes,668
+2015-11-30,Tomatoes,554
+2015-12-07,Tomatoes,539
+2015-12-14,Tomatoes,525
+2015-12-21,Tomatoes,369
+2015-01-05,Red Onions,382
+2015-01-12,Red Onions,362
+2015-01-19,Red Onions,379
+2015-01-26,Red Onions,387
+2015-02-02,Red Onions,400
+2015-02-09,Red Onions,382
+2015-02-16,Red Onions,359
+2015-02-23,Red Onions,364
+2015-03-02,Red Onions,400
+2015-03-09,Red Onions,379
+2015-03-16,Red Onions,380
+2015-03-23,Red Onions,370
+2015-03-30,Red Onions,431
+2015-04-06,Red Onions,430
+2015-04-13,Red Onions,408
+2015-04-20,Red Onions,383
+2015-04-27,Red Onions,381
+2015-05-04,Red Onions,384
+2015-05-11,Red Onions,391
+2015-05-18,Red Onions,399
+2015-05-25,Red Onions,381
+2015-06-01,Red Onions,396
+2015-06-08,Red Onions,390
+2015-06-15,Red Onions,377
+2015-06-22,Red Onions,398
+2015-06-29,Red Onions,425
+2015-07-06,Red Onions,383
+2015-07-13,Red Onions,381
+2015-07-20,Red Onions,381
+2015-07-27,Red Onions,378
+2015-08-03,Red Onions,389
+2015-08-10,Red Onions,418
+2015-08-17,Red Onions,374
+2015-08-24,Red Onions,355
+2015-08-31,Red Onions,371
+2015-09-07,Red Onions,371
+2015-09-14,Red Onions,397
+2015-09-21,Red Onions,290
+2015-09-28,Red Onions,409
+2015-10-05,Red Onions,300
+2015-10-12,Red Onions,363
+2015-10-19,Red Onions,345
+2015-10-26,Red Onions,301
+2015-11-02,Red Onions,391
+2015-11-09,Red Onions,398
+2015-11-16,Red Onions,399
+2015-11-23,Red Onions,473
+2015-11-30,Red Onions,397
+2015-12-07,Red Onions,384
+2015-12-14,Red Onions,380
+2015-12-21,Red Onions,270
+2015-01-05,Red Peppers,307
+2015-01-12,Red Peppers,308
+2015-01-19,Red Peppers,310
+2015-01-26,Red Peppers,334
+2015-02-02,Red Peppers,324
+2015-02-09,Red Peppers,335
+2015-02-16,Red Peppers,314
+2015-02-23,Red Peppers,295
+2015-03-02,Red Peppers,360
+2015-03-09,Red Peppers,336
+2015-03-16,Red Peppers,311
+2015-03-23,Red Peppers,332
+2015-03-30,Red Peppers,354
+2015-04-06,Red Peppers,357
+2015-04-13,Red Peppers,331
+2015-04-20,Red Peppers,341
+2015-04-27,Red Peppers,308
+2015-05-04,Red Peppers,312
+2015-05-11,Red Peppers,321
+2015-05-18,Red Peppers,310
+2015-05-25,Red Peppers,293
+2015-06-01,Red Peppers,316
+2015-06-08,Red Peppers,315
+2015-06-15,Red Peppers,280
+2015-06-22,Red Peppers,336
+2015-06-29,Red Peppers,351
+2015-07-06,Red Peppers,340
+2015-07-13,Red Peppers,322
+2015-07-20,Red Peppers,338
+2015-07-27,Red Peppers,319
+2015-08-03,Red Peppers,314
+2015-08-10,Red Peppers,303
+2015-08-17,Red Peppers,311
+2015-08-24,Red Peppers,283
+2015-08-31,Red Peppers,339
+2015-09-07,Red Peppers,326
+2015-09-14,Red Peppers,327
+2015-09-21,Red Peppers,232
+2015-09-28,Red Peppers,356
+2015-10-05,Red Peppers,240
+2015-10-12,Red Peppers,313
+2015-10-19,Red Peppers,285
+2015-10-26,Red Peppers,270
+2015-11-02,Red Peppers,304
+2015-11-09,Red Peppers,313
+2015-11-16,Red Peppers,318
+2015-11-23,Red Peppers,408
+2015-11-30,Red Peppers,354
+2015-12-07,Red Peppers,325
+2015-12-14,Red Peppers,324
+2015-12-21,Red Peppers,247
+2015-01-05,Pepperoni,219
+2015-01-12,Pepperoni,200
+2015-01-19,Pepperoni,200
+2015-01-26,Pepperoni,204
+2015-02-02,Pepperoni,205
+2015-02-09,Pepperoni,182
+2015-02-16,Pepperoni,192
+2015-02-23,Pepperoni,227
+2015-03-02,Pepperoni,205
+2015-03-09,Pepperoni,195
+2015-03-16,Pepperoni,201
+2015-03-23,Pepperoni,196
+2015-03-30,Pepperoni,210
+2015-04-06,Pepperoni,190
+2015-04-13,Pepperoni,198
+2015-04-20,Pepperoni,206
+2015-04-27,Pepperoni,210
+2015-05-04,Pepperoni,217
+2015-05-11,Pepperoni,237
+2015-05-18,Pepperoni,218
+2015-05-25,Pepperoni,195
+2015-06-01,Pepperoni,213
+2015-06-08,Pepperoni,200
+2015-06-15,Pepperoni,167
+2015-06-22,Pepperoni,203
+2015-06-29,Pepperoni,249
+2015-07-06,Pepperoni,200
+2015-07-13,Pepperoni,194
+2015-07-20,Pepperoni,212
+2015-07-27,Pepperoni,223
+2015-08-03,Pepperoni,205
+2015-08-10,Pepperoni,216
+2015-08-17,Pepperoni,219
+2015-08-24,Pepperoni,182
+2015-08-31,Pepperoni,193
+2015-09-07,Pepperoni,215
+2015-09-14,Pepperoni,217
+2015-09-21,Pepperoni,152
+2015-09-28,Pepperoni,225
+2015-10-05,Pepperoni,163
+2015-10-12,Pepperoni,186
+2015-10-19,Pepperoni,202
+2015-10-26,Pepperoni,196
+2015-11-02,Pepperoni,203
+2015-11-09,Pepperoni,197
+2015-11-16,Pepperoni,178
+2015-11-23,Pepperoni,238
+2015-11-30,Pepperoni,208
+2015-12-07,Pepperoni,205
+2015-12-14,Pepperoni,203
+2015-12-21,Pepperoni,154
+2015-01-05,Spinach,203
+2015-01-12,Spinach,187
+2015-01-19,Spinach,200
+2015-01-26,Spinach,183
+2015-02-02,Spinach,211
+2015-02-09,Spinach,183
+2015-02-16,Spinach,214
+2015-02-23,Spinach,230
+2015-03-02,Spinach,196
+2015-03-09,Spinach,194
+2015-03-16,Spinach,198
+2015-03-23,Spinach,203
+2015-03-30,Spinach,195
+2015-04-06,Spinach,183
+2015-04-13,Spinach,203
+2015-04-20,Spinach,198
+2015-04-27,Spinach,219
+2015-05-04,Spinach,204
+2015-05-11,Spinach,193
+2015-05-18,Spinach,199
+2015-05-25,Spinach,178
+2015-06-01,Spinach,215
+2015-06-08,Spinach,195
+2015-06-15,Spinach,210
+2015-06-22,Spinach,210
+2015-06-29,Spinach,213
+2015-07-06,Spinach,194
+2015-07-13,Spinach,203
+2015-07-20,Spinach,188
+2015-07-27,Spinach,201
+2015-08-03,Spinach,208
+2015-08-10,Spinach,226
+2015-08-17,Spinach,199
+2015-08-24,Spinach,177
+2015-08-31,Spinach,190
+2015-09-07,Spinach,228
+2015-09-14,Spinach,203
+2015-09-21,Spinach,139
+2015-09-28,Spinach,174
+2015-10-05,Spinach,151
+2015-10-12,Spinach,173
+2015-10-19,Spinach,160
+2015-10-26,Spinach,147
+2015-11-02,Spinach,191
+2015-11-09,Spinach,201
+2015-11-16,Spinach,188
+2015-11-23,Spinach,223
+2015-11-30,Spinach,218
+2015-12-07,Spinach,198
+2015-12-14,Spinach,216
+2015-12-21,Spinach,142
+2015-01-05,Mushrooms,205
+2015-01-12,Mushrooms,169
+2015-01-19,Mushrooms,186
+2015-01-26,Mushrooms,176
+2015-02-02,Mushrooms,200
+2015-02-09,Mushrooms,180
+2015-02-16,Mushrooms,183
+2015-02-23,Mushrooms,199
+2015-03-02,Mushrooms,209
+2015-03-09,Mushrooms,196
+2015-03-16,Mushrooms,189
+2015-03-23,Mushrooms,189
+2015-03-30,Mushrooms,207
+2015-04-06,Mushrooms,195
+2015-04-13,Mushrooms,197
+2015-04-20,Mushrooms,186
+2015-04-27,Mushrooms,190
+2015-05-04,Mushrooms,190
+2015-05-11,Mushrooms,207
+2015-05-18,Mushrooms,191
+2015-05-25,Mushrooms,172
+2015-06-01,Mushrooms,197
+2015-06-08,Mushrooms,195
+2015-06-15,Mushrooms,179
+2015-06-22,Mushrooms,188
+2015-06-29,Mushrooms,227
+2015-07-06,Mushrooms,201
+2015-07-13,Mushrooms,182
+2015-07-20,Mushrooms,183
+2015-07-27,Mushrooms,200
+2015-08-03,Mushrooms,176
+2015-08-10,Mushrooms,211
+2015-08-17,Mushrooms,201
+2015-08-24,Mushrooms,172
+2015-08-31,Mushrooms,205
+2015-09-07,Mushrooms,196
+2015-09-14,Mushrooms,190
+2015-09-21,Mushrooms,140
+2015-09-28,Mushrooms,212
+2015-10-05,Mushrooms,134
+2015-10-12,Mushrooms,178
+2015-10-19,Mushrooms,184
+2015-10-26,Mushrooms,147
+2015-11-02,Mushrooms,168
+2015-11-09,Mushrooms,167
+2015-11-16,Mushrooms,171
+2015-11-23,Mushrooms,222
+2015-11-30,Mushrooms,193
+2015-12-07,Mushrooms,187
+2015-12-14,Mushrooms,178
+2015-12-21,Mushrooms,140
+2015-01-05,Chicken,158
+2015-01-12,Chicken,163
+2015-01-19,Chicken,159
+2015-01-26,Chicken,159
+2015-02-02,Chicken,156
+2015-02-09,Chicken,163
+2015-02-16,Chicken,182
+2015-02-23,Chicken,164
+2015-03-02,Chicken,177
+2015-03-09,Chicken,168
+2015-03-16,Chicken,163
+2015-03-23,Chicken,177
+2015-03-30,Chicken,189
+2015-04-06,Chicken,156
+2015-04-13,Chicken,170
+2015-04-20,Chicken,173
+2015-04-27,Chicken,169
+2015-05-04,Chicken,152
+2015-05-11,Chicken,163
+2015-05-18,Chicken,162
+2015-05-25,Chicken,147
+2015-06-01,Chicken,171
+2015-06-08,Chicken,147
+2015-06-15,Chicken,175
+2015-06-22,Chicken,184
+2015-06-29,Chicken,165
+2015-07-06,Chicken,173
+2015-07-13,Chicken,167
+2015-07-20,Chicken,169
+2015-07-27,Chicken,155
+2015-08-03,Chicken,189
+2015-08-10,Chicken,166
+2015-08-17,Chicken,168
+2015-08-24,Chicken,148
+2015-08-31,Chicken,165
+2015-09-07,Chicken,186
+2015-09-14,Chicken,184
+2015-09-21,Chicken,121
+2015-09-28,Chicken,171
+2015-10-05,Chicken,143
+2015-10-12,Chicken,155
+2015-10-19,Chicken,154
+2015-10-26,Chicken,146
+2015-11-02,Chicken,185
+2015-11-09,Chicken,179
+2015-11-16,Chicken,150
+2015-11-23,Chicken,192
+2015-11-30,Chicken,197
+2015-12-07,Chicken,177
+2015-12-14,Chicken,168
+2015-12-21,Chicken,124
+2015-01-05,Capocollo,136
+2015-01-12,Capocollo,120
+2015-01-19,Capocollo,120
+2015-01-26,Capocollo,136
+2015-02-02,Capocollo,155
+2015-02-09,Capocollo,113
+2015-02-16,Capocollo,106
+2015-02-23,Capocollo,127
+2015-03-02,Capocollo,127
+2015-03-09,Capocollo,112
+2015-03-16,Capocollo,137
+2015-03-23,Capocollo,131
+2015-03-30,Capocollo,146
+2015-04-06,Capocollo,143
+2015-04-13,Capocollo,134
+2015-04-20,Capocollo,136
+2015-04-27,Capocollo,134
+2015-05-04,Capocollo,121
+2015-05-11,Capocollo,146
+2015-05-18,Capocollo,129
+2015-05-25,Capocollo,138
+2015-06-01,Capocollo,162
+2015-06-08,Capocollo,123
+2015-06-15,Capocollo,123
+2015-06-22,Capocollo,148
+2015-06-29,Capocollo,138
+2015-07-06,Capocollo,140
+2015-07-13,Capocollo,137
+2015-07-20,Capocollo,137
+2015-07-27,Capocollo,114
+2015-08-03,Capocollo,124
+2015-08-10,Capocollo,123
+2015-08-17,Capocollo,128
+2015-08-24,Capocollo,116
+2015-08-31,Capocollo,121
+2015-09-07,Capocollo,142
+2015-09-14,Capocollo,116
+2015-09-21,Capocollo,74
+2015-09-28,Capocollo,128
+2015-10-05,Capocollo,106
+2015-10-12,Capocollo,120
+2015-10-19,Capocollo,130
+2015-10-26,Capocollo,100
+2015-11-02,Capocollo,134
+2015-11-09,Capocollo,133
+2015-11-16,Capocollo,124
+2015-11-23,Capocollo,154
+2015-11-30,Capocollo,141
+2015-12-07,Capocollo,132
+2015-12-14,Capocollo,137
+2015-12-21,Capocollo,84
